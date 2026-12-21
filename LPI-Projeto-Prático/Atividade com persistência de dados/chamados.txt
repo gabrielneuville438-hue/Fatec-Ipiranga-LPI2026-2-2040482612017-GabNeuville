@@ -1,0 +1,12 @@
+0001;Marcos Lima;Tecnologia da Informação;Impressora do 2  andar n o imprime
+0002;Paula Reis;Financeiro;Senha expirada, n o acesso o ERP
+0003;Gabriel Neuville;Tecnologia da Informação;Falta de  gua encarnada
+0004;Marcos Rubio;Jurídico;Ar condicionado soltando poeira
+0005;Lydia Scarov;Comercial;Senha alterada no ERP comercial
+0006;Wagner Uchida;Turismo;Controle de projetor desaparecido
+0007;Weligton Dias;Mecânica;Motor do carro da empresa furtado
+0008;Ederson Figueira;Turismo;Os folhetos das viagens est o sem tinta colorida
+0009;Julia Lima;Marketing;Telefone sem fio
+0010;Jean Pincel;Design;M quina de caf  com defeito
+0011;Cla�dio Pires;Logística;Planilha do excel desatualizada
+0012;Vanderlei da Costa;Mecânica;Estoque de pneus acabado

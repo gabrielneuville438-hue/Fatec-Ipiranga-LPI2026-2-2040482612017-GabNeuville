@@ -1,0 +1,4 @@
+MUD-001;Pitangueira;Frutíferas;20;Muda com 30 cm de altura;12.5;true;
+MUD-002;Cerejeira;Frutíferas;15;Muda com 1 metro de altura;50.0;true;
+MUD-003;Pau Brasil;Florestais e Nativas;0;Muda com umammadeira nobre vindo do nordeste;50.0;false;Desmatamento
+MUD-004;Pinheiro;Silviculturais;0;Muda com 1 metro de altura;30.5;true;
